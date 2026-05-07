@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Universal IR Remote</string>
+
+    <!-- Stage 0 status screen -->
+    <string name="stage_status">Universal IR Remote — Stage 0 OK</string>
+    <string name="ir_status_available">IR disponível: true ✓</string>
+    <string name="ir_status_unavailable">IR disponível: false — dispositivo sem IR blaster</string>
+
+    <!-- Brand selection -->
+    <string name="title_select_brand">Escolha a marca da TV</string>
+
+    <!-- Brands -->
+    <string name="brand_lg">LG</string>
+    <string name="brand_samsung">Samsung</string>
+    <string name="brand_tcl">TCL</string>
+    <string name="brand_aoc">AOC</string>
+    <string name="brand_philips">Philips</string>
+    <string name="brand_philco">Philco</string>
+    <string name="brand_sony">Sony</string>
+
+    <!-- IR buttons -->
+    <string name="btn_power">Power</string>
+    <string name="btn_vol_up">Vol +</string>
+    <string name="btn_vol_down">Vol -</string>
+    <string name="btn_mute">Mudo</string>
+    <string name="btn_ch_up">Canal +</string>
+    <string name="btn_ch_down">Canal -</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_back">Voltar</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_menu">Menu</string>
+    <string name="btn_up">Cima</string>
+    <string name="btn_down">Baixo</string>
+    <string name="btn_left">Esquerda</string>
+    <string name="btn_right">Direita</string>
+
+    <!-- Streaming shortcuts -->
+    <string name="streaming_netflix">Netflix</string>
+    <string name="streaming_youtube">YouTube</string>
+    <string name="streaming_prime">Prime</string>
+    <string name="streaming_disney">Disney+</string>
+    <string name="streaming_globoplay">Globo</string>
+    <string name="streaming_max">Max</string>
+
+    <!-- Errors / warnings -->
+    <string name="error_no_ir">Este dispositivo não possui IR blaster. O app não funcionará como controle remoto.</string>
+    <string name="streaming_open_manually">Abra o app manualmente no menu da TV</string>
+</resources>

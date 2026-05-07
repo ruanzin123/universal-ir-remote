@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing scale -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+
+    <!-- IR button sizes — ADHD-first: large touch targets -->
+    <dimen name="ir_button_size_normal">56dp</dimen>
+    <dimen name="ir_button_size_large">72dp</dimen>
+    <dimen name="ir_button_size_streaming">48dp</dimen>
+    <dimen name="ir_button_corner_radius">12dp</dimen>
+    <dimen name="ir_button_min_spacing">8dp</dimen>
+
+    <!-- Typography -->
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_button_label">12sp</dimen>
+    <dimen name="text_title">20sp</dimen>
+    <dimen name="text_headline">24sp</dimen>
+
+    <!-- Streaming bar -->
+    <dimen name="streaming_bar_height">72dp</dimen>
+    <dimen name="streaming_bar_item_size">48dp</dimen>
+</resources>

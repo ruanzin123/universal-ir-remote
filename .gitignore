@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio
+*.iml
+.idea/
+*.class
+*.jar
+!gradle-wrapper.jar
+*.war
+*.ear
+
+# Local config (contains machine-specific SDK path — DO NOT COMMIT)
+local.properties
+
+# macOS
+.DS_Store
+
+# Keys / signing
+*.keystore
+*.jks
+
+# Build outputs
+/captures
+.externalNativeBuild
+.cxx
