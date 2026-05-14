@@ -9,7 +9,6 @@ import android.content.SharedPreferences
  * This is the only persistent state in the app (zero account, zero backend).
  * Key: "last_brand" → value: brand identifier string (e.g., "lg", "samsung").
  *
- * Stage 0: stub — full implementation arrives in Stage 6.
  */
 class BrandPreferences(context: Context) {
 

@@ -37,6 +37,7 @@ class DebounceClickListener(
 
         lastTouchTime = now
         isTransmitting = true
+        v.performClick()
 
         // Feedback visual: escurece o botão enquanto transmite
         v.alpha = 0.5f

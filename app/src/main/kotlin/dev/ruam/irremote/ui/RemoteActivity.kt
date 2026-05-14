@@ -21,7 +21,6 @@ import dev.ruam.irremote.util.HapticFeedback
 /**
  * Tela do controle remoto IR para uma marca de TV específica.
  *
- * Stage 3: layout completo — Power, Canais, D-pad, Volume, Mute, Home, Back, Menu.
  * A marca é recebida do Intent via [KEY_BRAND] (padrão: "samsung").
  *
  * Fluxo de cada botão:

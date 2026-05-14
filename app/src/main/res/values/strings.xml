@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name">Universal IR Remote</string>
 
     <!-- Brand selection -->
@@ -57,7 +57,7 @@
     <string name="no_ir_subtitle">Universal IR Remote precisa de um IR blaster para funcionar. O seu aparelho não possui esse hardware.</string>
     <string name="no_ir_learn_more">Saiba mais</string>
     <string name="no_ir_dialog_title">O que é um IR blaster?</string>
-    <string name="no_ir_dialog_message">IR blaster é um transmissor infravermelho que emite luz IR para controlar aparelhos como TVs. Aparelhos sem esse componente não conseguem enviar comandos de controle remoto.</string>
+    <string name="no_ir_dialog_message" tools:ignore="Typos">IR blaster é um transmissor infravermelho que emite luz IR para controlar aparelhos como TVs. Aparelhos sem esse componente não conseguem enviar comandos de controle remoto.</string>
     <string name="no_ir_dialog_ok">Entendi</string>
 
     <!-- Labels de grupo — controle remoto -->
@@ -85,7 +85,7 @@
 
     <!-- Novo fluxo de teste -->
     <string name="ir_test_ask_tv_off_title">A TV está desligada?</string>
-    <string name="ir_test_ask_tv_off_msg">Se estiver desligada, vamos ligar ela primeiro para confirmar que o comando chegou.</string>
+    <string name="ir_test_ask_tv_off_msg" tools:ignore="Typos">Se estiver desligada, vamos ligar ela primeiro para confirmar que o comando chegou.</string>
     <string name="ir_test_tv_off_yes">Sim, está desligada</string>
     <string name="ir_test_tv_off_no">Não, já está ligada</string>
     <string name="ir_test_vol_instruction">Aponte o celular para a TV e toque o botão</string>
@@ -93,7 +93,7 @@
     <string name="ir_test_vol_question">O volume aumentou?</string>
     <string name="ir_test_vol_yes">Sim</string>
     <string name="ir_test_vol_no">Não</string>
-    <string name="ir_test_power_sent">Comando enviado — aguarde a TV ligar</string>
+    <string name="ir_test_power_sent" tools:ignore="Typos">Comando enviado — aguarde a TV ligar</string>
     <string name="ir_test_troubleshoot_title">Dicas de solução</string>
     <string name="ir_test_tip_1">• Verifique se a lente IR está desobstruída</string>
     <string name="ir_test_tip_2">• Tente a menos de 1 metro da TV</string>
