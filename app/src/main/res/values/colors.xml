@@ -1,30 +1,53 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Background layers -->
-    <color name="background_dark">#121212</color>
-    <color name="surface_dark">#1F1F1F</color>
-    <color name="surface_variant">#2A2A2A</color>
+    <!-- Paleta Mi Remote -->
+    <color name="bg_base">#FF111111</color>
+    <color name="bg_card">#FF1E1E2A</color>
+    <color name="bg_button">#FF252533</color>
+    <color name="bg_button_pressed">#FF32324A</color>
+    <color name="bg_streaming_bar">#FF0D0D0D</color>
 
-    <!-- Primary — calm blue, ADHD-friendly -->
-    <color name="primary">#4FC3F7</color>
-    <color name="primary_dark">#0393C7</color>
-    <color name="on_primary">#000000</color>
+    <!-- Texto -->
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#FF9E9E9E</color>
+    <color name="text_label">#FFBDBDBD</color>
+    <color name="text_tertiary">#FF636366</color>
 
-    <!-- Text -->
-    <color name="text_primary">#FFFFFF</color>
-    <color name="text_secondary">#B3B3B3</color>
-    <color name="text_disabled">#616161</color>
+    <!-- Acentos Mi Remote -->
+    <color name="accent_blue">#FF4FC3F7</color>
+    <color name="accent_power">#FFFF5252</color>
+    <color name="accent_primary">#FFFF5252</color>
 
-    <!-- Semantic -->
-    <color name="error">#CF6679</color>
-    <color name="success">#81C784</color>
+    <!-- Bordas -->
+    <color name="border_card">#FF2A2A3A</color>
+    <color name="border_subtle">#FF2A2A3A</color>
+    <color name="border_emphasis">#FF38383A</color>
 
-    <!-- IR button states -->
-    <color name="ir_button_default">#2A2A2A</color>
-    <color name="ir_button_pressed">#3D3D3D</color>
-    <color name="ir_button_power">#4FC3F7</color>
-    <color name="ir_button_text">#FFFFFF</color>
+    <!-- Status -->
+    <color name="status_success">#FF30D158</color>
+    <color name="status_warning">#FFFF9F0A</color>
+    <color name="status_error">#FFFF453A</color>
 
-    <!-- Streaming bar -->
-    <color name="streaming_bar_bg">#1A1A1A</color>
+    <!-- Streaming logos -->
+    <color name="brand_netflix">#FFE50914</color>
+    <color name="brand_youtube">#FFFF0000</color>
+    <color name="brand_prime">#FF00A8E1</color>
+    <color name="brand_disney">#FF1F80E0</color>
+    <color name="brand_globoplay">#FFFF5300</color>
+    <color name="brand_max">#FF002BE7</color>
+
+    <!-- Aliases para compatibilidade -->
+    <color name="background_dark">@color/bg_base</color>
+    <color name="bg_base_alias">@color/bg_base</color>
+    <color name="bg_surface">#FF1E1E2A</color>
+    <color name="bg_surface_pressed">#FF32324A</color>
+    <color name="bg_divider">#FF2A2A3A</color>
+
+    <!-- Legacy aliases -->
+    <color name="accent_error">@color/status_error</color>
+    <color name="accent_success">@color/status_success</color>
+    <color name="text_hint">@color/text_tertiary</color>
+    <color name="primary">#FF4FC3F7</color>
+    <color name="primary_dark">#FF0288D1</color>
+    <color name="on_primary">#FFFFFFFF</color>
 </resources>

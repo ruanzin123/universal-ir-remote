@@ -1,36 +1,216 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout
+<androidx.coordinatorlayout.widget.CoordinatorLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/background_dark"
-    android:padding="@dimen/spacing_lg">
+    android:background="@color/bg_base">
 
-    <TextView
-        android:id="@+id/tvStageStatus"
-        android:layout_width="wrap_content"
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarLayout"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="@string/stage_status"
-        android:textColor="@color/text_primary"
-        android:textSize="@dimen/text_title"
-        android:fontFamily="sans-serif-medium"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toTopOf="@id/tvIrStatus"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintVertical_chainStyle="packed" />
+        android:background="@color/bg_base"
+        app:elevation="0dp">
 
-    <TextView
-        android:id="@+id/tvIrStatus"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:textColor="@color/primary"
-        android:textSize="@dimen/text_body"
-        android:layout_marginTop="@dimen/spacing_md"
-        app:layout_constraintTop_toBottomOf="@id/tvStageStatus"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/bg_base"
+            app:title="@string/app_name"
+            app:titleTextColor="@color/text_primary"/>
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="32dp">
+
+            <!-- Titulo principal Mi Remote style -->
+            <TextView
+                android:id="@+id/tvTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/title_select_brand"
+                android:textColor="@color/text_primary"
+                android:textSize="22sp"
+                android:fontFamily="sans-serif-medium"
+                android:letterSpacing="-0.02"
+                android:paddingStart="8dp"
+                android:gravity="start"/>
+
+            <!-- Subtitulo -->
+            <TextView
+                android:id="@+id/tvSubtitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/subtitle_select_brand"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp"
+                android:fontFamily="sans-serif"
+                android:gravity="start"
+                android:lineSpacingMultiplier="1.3"
+                android:paddingStart="8dp"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- Grid 2 colunas de cards Mi Remote -->
+            <GridLayout
+                android:id="@+id/gridMarcas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="2">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnLg"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/btn_card_bg"
+                    android:text="@string/brand_lg"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:contentDescription="@string/brand_lg_desc"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:cornerRadius="20dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSamsung"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/btn_card_bg"
+                    android:text="@string/brand_samsung"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:contentDescription="@string/brand_samsung_desc"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:cornerRadius="20dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnTcl"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/btn_card_bg"
+                    android:text="@string/brand_tcl"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:contentDescription="@string/brand_tcl_desc"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:cornerRadius="20dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAoc"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/btn_card_bg"
+                    android:text="@string/brand_aoc"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:contentDescription="@string/brand_aoc_desc"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:cornerRadius="20dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPhilips"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/btn_card_bg"
+                    android:text="@string/brand_philips"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:contentDescription="@string/brand_philips_desc"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:cornerRadius="20dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPhilco"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/btn_card_bg"
+                    android:text="@string/brand_philco"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:contentDescription="@string/brand_philco_desc"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:cornerRadius="20dp"
+                    android:layout_columnWeight="1"
+                    android:layout_gravity="fill"/>
+
+                <!-- Sony — ocupa as 2 colunas -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSony"
+                    android:layout_width="0dp"
+                    android:layout_height="72dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/btn_card_bg"
+                    android:text="@string/brand_sony"
+                    android:textColor="@color/text_primary"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:contentDescription="@string/brand_sony_desc"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:cornerRadius="20dp"
+                    android:layout_columnWeight="1"
+                    android:layout_columnSpan="2"
+                    android:layout_gravity="fill"/>
+
+            </GridLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

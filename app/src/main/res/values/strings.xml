@@ -2,11 +2,6 @@
 <resources>
     <string name="app_name">Universal IR Remote</string>
 
-    <!-- Stage 0 status screen -->
-    <string name="stage_status">Universal IR Remote — Stage 0 OK</string>
-    <string name="ir_status_available">IR disponível: true ✓</string>
-    <string name="ir_status_unavailable">IR disponível: false — dispositivo sem IR blaster</string>
-
     <!-- Brand selection -->
     <string name="title_select_brand">Escolha a marca da TV</string>
 
@@ -19,6 +14,15 @@
     <string name="brand_philco">Philco</string>
     <string name="brand_sony">Sony</string>
 
+    <!-- Acessibilidade — content description dos botões de marca -->
+    <string name="brand_lg_desc">Selecionar marca LG</string>
+    <string name="brand_samsung_desc">Selecionar marca Samsung</string>
+    <string name="brand_tcl_desc">Selecionar marca TCL</string>
+    <string name="brand_aoc_desc">Selecionar marca AOC</string>
+    <string name="brand_philips_desc">Selecionar marca Philips</string>
+    <string name="brand_philco_desc">Selecionar marca Philco</string>
+    <string name="brand_sony_desc">Selecionar marca Sony</string>
+
     <!-- IR buttons -->
     <string name="btn_power">Power</string>
     <string name="btn_vol_up">Vol +</string>
@@ -30,6 +34,7 @@
     <string name="btn_back">Voltar</string>
     <string name="btn_home">Home</string>
     <string name="btn_menu">Menu</string>
+    <string name="btn_input">Entrada\nHDMI · AV</string>
     <string name="btn_up">Cima</string>
     <string name="btn_down">Baixo</string>
     <string name="btn_left">Esquerda</string>
@@ -46,4 +51,61 @@
     <!-- Errors / warnings -->
     <string name="error_no_ir">Este dispositivo não possui IR blaster. O app não funcionará como controle remoto.</string>
     <string name="streaming_open_manually">Abra o app manualmente no menu da TV</string>
+
+    <!-- NoIrActivity -->
+    <string name="no_ir_title">Este dispositivo não tem IR blaster</string>
+    <string name="no_ir_subtitle">Universal IR Remote precisa de um IR blaster para funcionar. O seu aparelho não possui esse hardware.</string>
+    <string name="no_ir_learn_more">Saiba mais</string>
+    <string name="no_ir_dialog_title">O que é um IR blaster?</string>
+    <string name="no_ir_dialog_message">IR blaster é um transmissor infravermelho que emite luz IR para controlar aparelhos como TVs. Aparelhos sem esse componente não conseguem enviar comandos de controle remoto.</string>
+    <string name="no_ir_dialog_ok">Entendi</string>
+
+    <!-- Labels de grupo — controle remoto -->
+    <string name="group_label_channels">CANAIS</string>
+    <string name="group_label_navigation">NAVEGAÇÃO</string>
+    <string name="group_label_volume">VOLUME</string>
+    <string name="group_label_system">SISTEMA</string>
+    <string name="group_label_streaming">STREAMING</string>
+
+    <!-- Subtitulo da tela de selecao de marca -->
+    <string name="subtitle_select_brand">Selecione a marca da sua TV para começar</string>
+
+    <!-- RemoteActivity -->
+    <string name="action_trocar_tv">Trocar TV</string>
+
+    <!-- IrTestActivity -->
+    <string name="ir_test_title">Teste o IR blaster</string>
+    <string name="ir_test_instruction">Vamos encontrar o código certo para sua TV</string>
+    <string name="ir_test_subtitle">Código %1$d de %2$d — aponte o celular para a TV</string>
+    <string name="ir_test_subtitle_single">Aponte o celular para a TV, menos de 3 metros</string>
+    <string name="ir_test_btn_test">TESTAR AGORA</string>
+    <string name="ir_test_btn_worked">Funcionou</string>
+    <string name="ir_test_btn_not_worked">Não funcionou</string>
+    <string name="ir_test_btn_retry">Tentar novamente</string>
+
+    <!-- Novo fluxo de teste -->
+    <string name="ir_test_ask_tv_off_title">A TV está desligada?</string>
+    <string name="ir_test_ask_tv_off_msg">Se estiver desligada, vamos ligar ela primeiro para confirmar que o comando chegou.</string>
+    <string name="ir_test_tv_off_yes">Sim, está desligada</string>
+    <string name="ir_test_tv_off_no">Não, já está ligada</string>
+    <string name="ir_test_vol_instruction">Aponte o celular para a TV e toque o botão</string>
+    <string name="ir_test_vol_btn">VOL +</string>
+    <string name="ir_test_vol_question">O volume aumentou?</string>
+    <string name="ir_test_vol_yes">Sim</string>
+    <string name="ir_test_vol_no">Não</string>
+    <string name="ir_test_power_sent">Comando enviado — aguarde a TV ligar</string>
+    <string name="ir_test_troubleshoot_title">Dicas de solução</string>
+    <string name="ir_test_tip_1">• Verifique se a lente IR está desobstruída</string>
+    <string name="ir_test_tip_2">• Tente a menos de 1 metro da TV</string>
+    <string name="ir_test_tip_3">• Certifique-se de que a TV está ligada na tomada</string>
+    <string name="ir_test_toast_confirmed">IR confirmado!</string>
+
+    <!-- Confirmação de funcionamento após comando IR -->
+    <string name="confirm_power">A TV ligou / desligou?</string>
+    <string name="confirm_vol_up">Volume aumentou?</string>
+    <string name="confirm_vol_down">Volume diminuiu?</string>
+    <string name="confirm_mute">Som silenciado?</string>
+    <string name="confirm_ch_up">Canal avançou?</string>
+    <string name="confirm_ch_down">Canal voltou?</string>
+    <string name="confirm_no">Não funcionou</string>
 </resources>

@@ -1,37 +1,37 @@
 package dev.ruam.irremote.ir
 
 /**
- * Represents a single IR command to be transmitted via the device's IR blaster.
+ * Representa um único comando IR a ser transmitido pelo IR blaster do dispositivo.
  *
- * Note: [IntArray] does not generate structural equals/hashCode in Kotlin data classes.
- * We override them manually to ensure two IrCode instances with identical patterns
- * are considered equal (important for deduplication and testing).
+ * Nota: [IntArray] não gera equals/hashCode estrutural em data classes Kotlin.
+ * Sobrescrevemos manualmente para garantir que dois IrCode com padrões idênticos
+ * sejam considerados iguais (importante para deduplicação e cache).
  *
- * @property function  Human-readable function name (e.g., "power", "vol_up", "netflix").
- * @property frequency Carrier frequency in Hz (e.g., 38000 for NEC/RC5).
- * @property pattern   Alternating on/off durations in microseconds.
- * @property protocol  IR protocol name (e.g., "NEC", "RC5", "RC6", "Sony SIRC").
+ * @property brand     Identificador da marca (ex: "samsung", "lg"). Corresponde ao nome do arquivo JSON.
+ * @property function  Nome legível da função (ex: "power", "vol_up", "netflix").
+ * @property frequency Frequência portadora em Hz (ex: 38000 para NEC/RC5).
+ * @property pattern   Durações alternadas ligado/desligado em microssegundos.
  */
 data class IrCode(
+    val brand: String,
     val function: String,
     val frequency: Int,
-    val pattern: IntArray,
-    val protocol: String
+    val pattern: IntArray
 ) {
     override fun equals(other: Any?): Boolean {
         if (this === other) return true
         if (other !is IrCode) return false
-        return function == other.function &&
+        return brand == other.brand &&
+            function == other.function &&
             frequency == other.frequency &&
-            pattern.contentEquals(other.pattern) &&
-            protocol == other.protocol
+            pattern.contentEquals(other.pattern)
     }
 
     override fun hashCode(): Int {
-        var result = function.hashCode()
+        var result = brand.hashCode()
+        result = 31 * result + function.hashCode()
         result = 31 * result + frequency
         result = 31 * result + pattern.contentHashCode()
-        result = 31 * result + protocol.hashCode()
         return result
     }
 }

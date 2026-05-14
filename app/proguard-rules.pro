@@ -1,2 +1,6 @@
 # Add project specific ProGuard rules here.
-# Stage 0: empty — minify disabled for debug builds
+
+# org.json — parser de IR codes
+-keep class org.json.** { *; }
+# ConsumerIrManager — não ofuscar a API de hardware IR
+-keep class android.hardware.ConsumerIrManager { *; }

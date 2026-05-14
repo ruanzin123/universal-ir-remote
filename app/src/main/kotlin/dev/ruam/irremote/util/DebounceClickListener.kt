@@ -38,15 +38,18 @@ class DebounceClickListener(
         lastTouchTime = now
         isTransmitting = true
 
-        // Visual feedback: dim the button while transmitting
+        // Feedback visual: escurece o botão enquanto transmite
         v.alpha = 0.5f
 
-        action.invoke()
-
-        v.postDelayed({
-            v.alpha = 1.0f
-            isTransmitting = false
-        }, debounceMs)
+        try {
+            action.invoke()
+        } finally {
+            // Garante reset mesmo se action lançar exceção
+            v.postDelayed({
+                v.alpha = 1.0f
+                isTransmitting = false
+            }, debounceMs)
+        }
 
         return true
     }

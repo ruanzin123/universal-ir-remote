@@ -9,14 +9,14 @@ Desenvolvido especificamente para usuários com TDAH: interface minimalista, bot
 | Stage | Descrição | Status |
 |-------|-----------|--------|
 | Stage 0 | Setup do projeto (scaffold, build, estrutura) | Concluído |
-| Stage 1 | Detecção de IR Blaster + tela de teste | Pendente |
-| Stage 2 | Primeiro disparo IR (Power hardcoded) | Pendente |
-| Stage 3 | LG completa | Pendente |
-| Stage 4 | Samsung completa | Pendente |
-| Stage 5 | TCL / AOC / Philips / Philco / Sony | Pendente |
-| Stage 6 | SharedPreferences (memória de marca) | Pendente |
-| Stage 7 | Polimento visual TDAH-first | Pendente |
-| Stage 8 | APK assinado para distribuição | Pendente |
+| Stage 1 | Detecção de IR Blaster + tela de teste | Concluído |
+| Stage 2 | Primeiro disparo IR (Power hardcoded) | Concluído |
+| Stage 3 | LG completa | Concluído |
+| Stage 4 | Samsung completa | Concluído |
+| Stage 5 | TCL / AOC / Philips / Philco / Sony | Concluído |
+| Stage 6 | SharedPreferences (memória de marca) | Concluído |
+| Stage 7 | Polimento visual TDAH-first | Concluído |
+| Stage 8 | APK assinado para distribuição | Concluído |
 
 ## Stack Técnica
 

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Remote control body (rounded rectangle) -->
+    <path
+        android:fillColor="#B3B3B3"
+        android:pathData="M34,8 L62,8 Q68,8 68,14 L68,82 Q68,88 62,88 L34,88 Q28,88 28,82 L28,14 Q28,8 34,8 Z" />
+
+    <!-- Remote control screen/display area -->
+    <path
+        android:fillColor="#121212"
+        android:pathData="M34,14 L62,14 L62,30 L34,30 Z" />
+
+    <!-- Button grid dots (3x4 layout) -->
+    <path
+        android:fillColor="#121212"
+        android:pathData="M38,38 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M48,38 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M58,38 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M38,50 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M48,50 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M58,50 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M38,62 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M48,62 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M58,62 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M38,74 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M48,74 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0
+                          M58,74 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+
+    <!-- Diagonal strike-through line (top-left to bottom-right) — error red -->
+    <path
+        android:strokeColor="#CF6679"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M16,16 L80,80" />
+
+    <!-- Circle border around the strike (optional visual clarity) -->
+    <path
+        android:strokeColor="#CF6679"
+        android:strokeWidth="4"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M48,4 m-44,0 a44,44 0 1,0 88,0 a44,44 0 1,0 -88,0" />
+
+</vector>
