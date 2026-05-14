@@ -1,4 +1,4 @@
-package dev.ruam.irremote.ui
+package dev.ruam.irremote.feature.brand
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity

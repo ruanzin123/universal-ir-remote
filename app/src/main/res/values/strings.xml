@@ -101,8 +101,20 @@
     <string name="ir_test_toast_confirmed">IR confirmado!</string>
 
     <!-- Settings -->
+    <string name="title_settings">Configurações</string>
     <string name="label_language">Idioma</string>
     <string name="label_touchpad_sensitivity">Sensibilidade do touchpad</string>
+
+    <!-- Remote toggle -->
+    <string name="action_change_tv">Trocar TV</string>
+    <string name="action_touchpad_mode">Modo Touchpad</string>
+    <string name="action_dpad_mode">Modo Botões</string>
+
+    <!-- Remote -->
+    <string name="title_remote">Controle Remoto</string>
+
+    <!-- Accessibility -->
+    <string name="cd_brand_button">Selecionar %s</string>
 
     <!-- Confirmação de funcionamento após comando IR -->
     <string name="confirm_power">A TV ligou / desligou?</string>

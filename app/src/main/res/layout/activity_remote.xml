@@ -38,6 +38,17 @@
             android:orientation="vertical"
             android:paddingBottom="32dp">
 
+            <!-- Toggle DPAD / Touchpad — conectado aos fragments na Task 25 -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_toggle_mode"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="8dp"
+                android:text="Touchpad"
+                android:checkable="true"
+                android:visibility="gone" />
+
             <!-- Barra de streaming — fundo mais escuro que o restante -->
             <HorizontalScrollView
                 android:layout_width="match_parent"

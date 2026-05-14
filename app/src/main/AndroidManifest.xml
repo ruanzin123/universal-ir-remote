@@ -23,7 +23,7 @@
         android:theme="@style/Theme.UniversalIRRemote">
 
         <activity
-            android:name=".ui.MainActivity"
+            android:name=".feature.brand.BrandActivity"
             android:exported="true"
             android:windowSoftInputMode="stateHidden">
             <intent-filter>
@@ -33,15 +33,15 @@
         </activity>
 
         <activity
-            android:name=".ui.RemoteActivity"
+            android:name=".feature.brand.NoIrActivity"
             android:exported="false" />
 
         <activity
-            android:name=".ui.NoIrActivity"
+            android:name=".feature.remote.RemoteActivity"
             android:exported="false" />
 
         <activity
-            android:name=".ui.IrTestActivity"
+            android:name=".feature.remote.IrTestActivity"
             android:exported="false" />
 
         <activity
