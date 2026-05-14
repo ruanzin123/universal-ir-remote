@@ -8,7 +8,6 @@
         <item name="colorSurface">@color/bg_surface</item>
         <item name="android:statusBarColor">@color/bg_base</item>
         <item name="android:navigationBarColor">@color/bg_base</item>
-        <item name="android:windowLightStatusBar">false</item>
         <item name="android:windowAnimationStyle">@style/NoTransitionAnimation</item>
         <item name="toolbarStyle">@style/Widget.UniversalIRRemote.Toolbar</item>
     </style>
