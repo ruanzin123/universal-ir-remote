@@ -100,6 +100,10 @@
     <string name="ir_test_tip_3">• Certifique-se de que a TV está ligada na tomada</string>
     <string name="ir_test_toast_confirmed">IR confirmado!</string>
 
+    <!-- Settings -->
+    <string name="label_language">Idioma</string>
+    <string name="label_touchpad_sensitivity">Sensibilidade do touchpad</string>
+
     <!-- Confirmação de funcionamento após comando IR -->
     <string name="confirm_power">A TV ligou / desligou?</string>
     <string name="confirm_vol_up">Volume aumentou?</string>
