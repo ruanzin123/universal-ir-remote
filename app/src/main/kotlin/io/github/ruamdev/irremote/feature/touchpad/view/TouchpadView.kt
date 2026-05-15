@@ -2,6 +2,7 @@ package io.github.ruamdev.irremote.feature.touchpad.view
 
 import android.content.Context
 import android.util.AttributeSet
+import android.util.Log
 import android.view.MotionEvent
 import android.view.View
 import io.github.ruamdev.irremote.core.model.RawTouch
@@ -20,6 +21,14 @@ class TouchpadView @JvmOverloads constructor(
 
     override fun onTouchEvent(event: MotionEvent): Boolean {
         val t = event.eventTime  // monotônico — correto para gestos
+        val actionName = when (event.actionMasked) {
+            MotionEvent.ACTION_DOWN   -> "DOWN"
+            MotionEvent.ACTION_MOVE   -> "MOVE"
+            MotionEvent.ACTION_UP     -> "UP"
+            MotionEvent.ACTION_CANCEL -> "CANCEL"
+            else                      -> "OTHER(${event.actionMasked})"
+        }
+        Log.d("TOUCHPAD_DEBUG", "TouchpadView.onTouchEvent action=$actionName x=${event.x} y=${event.y}")
         when (event.actionMasked) {
             MotionEvent.ACTION_DOWN -> {
                 onTouchRaw?.invoke(RawTouch.Down(event.x, event.y, t))

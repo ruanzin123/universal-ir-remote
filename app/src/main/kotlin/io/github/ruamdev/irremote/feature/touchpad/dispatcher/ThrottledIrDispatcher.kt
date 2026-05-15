@@ -1,5 +1,6 @@
 package io.github.ruamdev.irremote.feature.touchpad.dispatcher
 
+import android.util.Log
 import io.github.ruamdev.irremote.core.ir.IrTransport
 import io.github.ruamdev.irremote.core.model.Brand
 import io.github.ruamdev.irremote.core.model.CommandKey
@@ -55,8 +56,12 @@ class ThrottledIrDispatcher(
     }
 
     private fun dispatch(key: CommandKey) {
-        val command = repository.getCommand(brand, key) ?: return
-        if (!transport.supports(command.frequency)) return
+        val command = repository.getCommand(brand, key)
+        Log.d("TOUCHPAD_DEBUG", "ThrottledIrDispatcher.dispatch key=$key brand=$brand command=${if (command != null) "FOUND(freq=${command.frequency})" else "NULL — not in repository"}")
+        if (command == null) return
+        val supported = transport.supports(command.frequency)
+        Log.d("TOUCHPAD_DEBUG", "ThrottledIrDispatcher.dispatch transport.supports=${supported}")
+        if (!supported) return
         transport.send(command)
     }
 }
