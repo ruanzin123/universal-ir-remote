@@ -8,6 +8,7 @@ import androidx.fragment.app.Fragment
 import androidx.fragment.app.activityViewModels
 import io.github.ruamdev.irremote.R
 import io.github.ruamdev.irremote.core.model.CommandKey
+import io.github.ruamdev.irremote.util.HapticFeedback
 
 class DpadFragment : Fragment() {
 
@@ -38,7 +39,10 @@ class DpadFragment : Fragment() {
             R.id.btn_input    to CommandKey.INPUT
         )
         buttonMap.forEach { (id, key) ->
-            view.findViewById<View>(id)?.setOnClickListener { viewModel.sendCommand(key) }
+            view.findViewById<View>(id)?.setOnClickListener {
+                HapticFeedback.performClick(it)
+                viewModel.sendCommand(key)
+            }
         }
     }
 }

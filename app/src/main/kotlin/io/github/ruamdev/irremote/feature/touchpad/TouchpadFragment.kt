@@ -9,6 +9,7 @@ import androidx.fragment.app.viewModels
 import androidx.lifecycle.lifecycleScope
 import io.github.ruamdev.irremote.R
 import io.github.ruamdev.irremote.app
+import io.github.ruamdev.irremote.util.HapticFeedback
 import io.github.ruamdev.irremote.core.model.Brand
 import io.github.ruamdev.irremote.core.model.CommandKey
 import io.github.ruamdev.irremote.feature.touchpad.dispatcher.ThrottledIrDispatcher
@@ -53,8 +54,8 @@ class TouchpadFragment : Fragment() {
 
         touchpadView.onTouchRaw = { viewModel.onTouch(it) }
 
-        btnBack.setOnClickListener  { viewModel.onButtonTap(CommandKey.BACK) }
-        btnHome.setOnClickListener  { viewModel.onButtonTap(CommandKey.HOME) }
-        btnMenu.setOnClickListener  { viewModel.onButtonTap(CommandKey.MENU) }
+        btnBack.setOnClickListener  { HapticFeedback.performClick(it); viewModel.onButtonTap(CommandKey.BACK) }
+        btnHome.setOnClickListener  { HapticFeedback.performClick(it); viewModel.onButtonTap(CommandKey.HOME) }
+        btnMenu.setOnClickListener  { HapticFeedback.performClick(it); viewModel.onButtonTap(CommandKey.MENU) }
     }
 }

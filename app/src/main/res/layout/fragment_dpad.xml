@@ -35,7 +35,7 @@
                 app:iconSize="28dp"
                 app:iconGravity="textStart"
                 app:iconPadding="0dp"
-                app:rippleColor="@android:color/transparent"
+                app:rippleColor="@color/ripple_on_dark"
                 app:cornerRadius="40dp"/>
 
             <TextView
@@ -79,7 +79,7 @@
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     app:backgroundTint="@null"
-                    app:rippleColor="@android:color/transparent"/>
+                    app:rippleColor="@color/ripple_on_dark"/>
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btn_vol_down"
@@ -94,7 +94,7 @@
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     app:backgroundTint="@null"
-                    app:rippleColor="@android:color/transparent"/>
+                    app:rippleColor="@color/ripple_on_dark"/>
 
             </LinearLayout>
 
@@ -114,7 +114,7 @@
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 app:backgroundTint="@null"
-                app:rippleColor="@android:color/transparent"/>
+                app:rippleColor="@color/ripple_on_dark"/>
 
             <!-- Ch Up / Down -->
             <LinearLayout
@@ -135,7 +135,7 @@
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     app:backgroundTint="@null"
-                    app:rippleColor="@android:color/transparent"/>
+                    app:rippleColor="@color/ripple_on_dark"/>
 
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btn_ch_down"
@@ -150,7 +150,7 @@
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     app:backgroundTint="@null"
-                    app:rippleColor="@android:color/transparent"/>
+                    app:rippleColor="@color/ripple_on_dark"/>
 
             </LinearLayout>
 
@@ -181,7 +181,7 @@
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     app:backgroundTint="@null"
-                    app:rippleColor="@android:color/transparent"
+                    app:rippleColor="@color/ripple_on_dark"
                     app:layout_constraintTop_toTopOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintEnd_toEndOf="parent"
@@ -199,7 +199,7 @@
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     app:backgroundTint="@null"
-                    app:rippleColor="@android:color/transparent"
+                    app:rippleColor="@color/ripple_on_dark"
                     app:layout_constraintTop_toTopOf="parent"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
@@ -218,7 +218,7 @@
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     app:backgroundTint="@null"
-                    app:rippleColor="@android:color/transparent"
+                    app:rippleColor="@color/ripple_on_dark"
                     app:cornerRadius="38dp"
                     app:layout_constraintTop_toTopOf="parent"
                     app:layout_constraintBottom_toBottomOf="parent"
@@ -237,7 +237,7 @@
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     app:backgroundTint="@null"
-                    app:rippleColor="@android:color/transparent"
+                    app:rippleColor="@color/ripple_on_dark"
                     app:layout_constraintTop_toTopOf="parent"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toEndOf="@id/btn_ok"
@@ -255,7 +255,7 @@
                     android:insetTop="0dp"
                     android:insetBottom="0dp"
                     app:backgroundTint="@null"
-                    app:rippleColor="@android:color/transparent"
+                    app:rippleColor="@color/ripple_on_dark"
                     app:layout_constraintTop_toBottomOf="@id/btn_ok"
                     app:layout_constraintBottom_toBottomOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
@@ -289,7 +289,7 @@
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 app:backgroundTint="@null"
-                app:rippleColor="@android:color/transparent"/>
+                app:rippleColor="@color/ripple_on_dark"/>
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_back"
@@ -305,7 +305,7 @@
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 app:backgroundTint="@null"
-                app:rippleColor="@android:color/transparent"/>
+                app:rippleColor="@color/ripple_on_dark"/>
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_input"
@@ -321,7 +321,7 @@
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 app:backgroundTint="@null"
-                app:rippleColor="@android:color/transparent"/>
+                app:rippleColor="@color/ripple_on_dark"/>
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_menu"
@@ -337,7 +337,7 @@
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 app:backgroundTint="@null"
-                app:rippleColor="@android:color/transparent"/>
+                app:rippleColor="@color/ripple_on_dark"/>
 
         </LinearLayout>
 
