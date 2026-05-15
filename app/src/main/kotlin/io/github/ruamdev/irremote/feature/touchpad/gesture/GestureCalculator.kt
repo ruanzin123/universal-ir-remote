@@ -1,6 +1,5 @@
 package io.github.ruamdev.irremote.feature.touchpad.gesture
 
-import android.util.Log
 import io.github.ruamdev.irremote.core.model.CommandKey
 import io.github.ruamdev.irremote.core.model.GestureEvent
 import io.github.ruamdev.irremote.core.model.TouchpadMode
@@ -41,14 +40,9 @@ class GestureCalculator(
         lastX = x; lastY = y; lastMoveTime = timeMs
 
         val dist = distance(dx, dy)
-        Log.d("TOUCHPAD_DEBUG", "GestureCalculator.onMove dist=$dist deadZonePx=$deadZonePx dx=$dx dy=$dy")
-        if (dist < deadZonePx) {
-            Log.d("TOUCHPAD_DEBUG", "GestureCalculator.onMove -> null (inside dead zone)")
-            return null
-        }
+        if (dist < deadZonePx) return null
 
         val velocityPxPerMs = dist / dt
-        Log.d("TOUCHPAD_DEBUG", "GestureCalculator.onMove -> Drag(${dominantDirection(dx,dy)}, interval=${calculateInterval(velocityPxPerMs)}ms)")
         return GestureEvent.Drag(
             direction  = dominantDirection(dx, dy),
             velocity   = velocityPxPerMs,

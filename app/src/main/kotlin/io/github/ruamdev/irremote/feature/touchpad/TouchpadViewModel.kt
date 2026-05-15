@@ -1,6 +1,5 @@
 package io.github.ruamdev.irremote.feature.touchpad
 
-import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import io.github.ruamdev.irremote.core.model.CommandKey
@@ -45,21 +44,18 @@ class TouchpadViewModel(
 
     override fun onCleared() = dispatcher.stop()
 
-    private fun handleGesture(event: GestureEvent) {
-        Log.d("TOUCHPAD_DEBUG", "TouchpadViewModel.handleGesture event=${event::class.simpleName} detail=$event")
-        when (event) {
-            is GestureEvent.Tap  -> {
-                dispatcher.sendOnce(CommandKey.OK)
-                _state.update { it.copy(isDispatching = false) }
-            }
-            is GestureEvent.Drag -> {
-                dispatcher.start(event.direction, event.intervalMs)
-                _state.update { it.copy(isDispatching = true) }
-            }
-            GestureEvent.Release -> {
-                dispatcher.stop()
-                _state.update { it.copy(isDispatching = false) }
-            }
+    private fun handleGesture(event: GestureEvent) = when (event) {
+        is GestureEvent.Tap  -> {
+            dispatcher.sendOnce(CommandKey.OK)
+            _state.update { it.copy(isDispatching = false) }
+        }
+        is GestureEvent.Drag -> {
+            dispatcher.start(event.direction, event.intervalMs)
+            _state.update { it.copy(isDispatching = true) }
+        }
+        GestureEvent.Release -> {
+            dispatcher.stop()
+            _state.update { it.copy(isDispatching = false) }
         }
     }
 
