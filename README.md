@@ -1,66 +1,74 @@
 # Universal IR Remote
 
-Controle remoto universal via IR blaster para Android. 100% offline, sem conta, sem anúncios, sem telemetria.
+Control your TV with your phone's infrared blaster. No internet, no ads, no tracking.
 
-Desenvolvido especificamente para usuários com TDAH: interface minimalista, botões grandes, sem animações automáticas, dark mode por padrão.
+[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png" alt="Get it on F-Droid" height="80">](#)
 
-## Status dos Stages
+---
 
-| Stage | Descrição | Status |
-|-------|-----------|--------|
-| Stage 0 | Setup do projeto (scaffold, build, estrutura) | Concluído |
-| Stage 1 | Detecção de IR Blaster + tela de teste | Concluído |
-| Stage 2 | Primeiro disparo IR (Power hardcoded) | Concluído |
-| Stage 3 | LG completa | Concluído |
-| Stage 4 | Samsung completa | Concluído |
-| Stage 5 | TCL / AOC / Philips / Philco / Sony | Concluído |
-| Stage 6 | SharedPreferences (memória de marca) | Concluído |
-| Stage 7 | Polimento visual TDAH-first | Concluído |
-| Stage 8 | APK assinado para distribuição | Concluído |
+## Features
 
-## Stack Técnica
+- **D-Pad mode** — classic remote layout with power, volume, channels, navigation, and streaming shortcuts (Netflix, YouTube, Prime Video, Disney+, Globo Play, Max)
+- **Touchpad mode** — swipe to navigate, tap to select, hold for continuous scroll
+- **7 brands supported** — Sony, Samsung, LG, TCL, Philco, Philips, AOC
+- **Multi-set IR codes** — automatic fallback across code sets per brand
+- **Bilingual** — Portuguese (Brazil) and English
+- **100% offline** — no internet permission, no accounts, no telemetry
 
-| Camada | Tecnologia |
-|--------|-----------|
-| Linguagem | Kotlin 1.9+ |
-| Build | Gradle 8.7 + Kotlin DSL |
-| Min SDK | 21 (Android 5.0) |
-| Target SDK | 34 (Android 14) |
-| Java | 17 |
-| View System | XML clássico (sem Jetpack Compose) |
-| Arquitetura | MVVM lite |
-| Hardware | ConsumerIrManager |
-| Persistência | SharedPreferences |
+## Requirements
 
-## Marcas Suportadas (MVP v1.0)
+- Android 5.0 (API 21) or higher
+- Device with infrared blaster (Xiaomi, Poco, Redmi, and others)
 
-LG · Samsung · TCL · AOC · Philips · Philco · Sony
-
-## Fora do Escopo MVP (v2.0)
-
-- Multilaser, Positivo, CCE
-- Modo scan automático
-- Ar-condicionado, projetor, soundbar
-- Modo touchpad (cursor virtual)
-- Sincronização Smart TV via Wi-Fi
-
-## Como Buildar Localmente
-
-**Pré-requisitos:**
-- Java 17+ (`java -version`)
-- Android SDK com API 34+ (`ANDROID_HOME` configurado)
-- Criar `local.properties` na raiz com: `sdk.dir=/caminho/para/android/sdk`
+## Build Locally
 
 ```bash
+# Prerequisites: Java 17+, Android SDK API 35, ANDROID_HOME set
+
+git clone https://github.com/ruamdev/universal-ir-remote.git
+cd universal-ir-remote
+
 # Debug APK
 ./gradlew assembleDebug
 
-# Instalar no dispositivo conectado
+# Run unit tests
+./gradlew test
+
+# Install on connected device
 ./gradlew installDebug
 ```
 
-**Dispositivo de referência:** Xiaomi Poco X6 Pro 5G (codename: duchamp) — IR blaster confirmado.
+No signing config needed for debug builds. `local.properties` with signing keys is only required for release builds.
 
-## Licença
+## Architecture
 
-MIT — veja [LICENSE](LICENSE).
+| Layer | Technology |
+|-------|-----------|
+| Language | Kotlin 1.9 |
+| Build | Gradle 8.5.2 + Kotlin DSL |
+| Min SDK | 21 (Android 5.0) |
+| Target SDK | 35 (Android 15) |
+| View system | XML + Fragments |
+| Architecture | MVVM + StateFlow |
+| DI | Manual (no Hilt/Koin — F-Droid compatible) |
+| Hardware | `ConsumerIrManager` via `IrTransport` interface |
+| Persistence | `SharedPreferences` |
+| Tests | JUnit 4 + kotlinx-coroutines-test |
+
+### Key Design Rules
+
+- `feature/` modules never import `ConsumerIrManager` directly — always use `IrTransport`
+- Zero proprietary dependencies (no GMS, Firebase, HMS)
+- Signing config is optional and conditional — CI never requires a keystore
+
+## Adding a New Brand
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+[GPL-3.0](LICENSE) © 2026 ruamdev

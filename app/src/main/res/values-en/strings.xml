@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Universal IR Remote</string>
+
+    <!-- Brand selection -->
+    <string name="title_select_brand">Choose your TV</string>
+    <string name="subtitle_select_brand">Select your TV brand to start</string>
+
+    <!-- Brands -->
+    <string name="brand_lg">LG</string>
+    <string name="brand_samsung">Samsung</string>
+    <string name="brand_tcl">TCL</string>
+    <string name="brand_aoc">AOC</string>
+    <string name="brand_philips">Philips</string>
+    <string name="brand_philco">Philco</string>
+    <string name="brand_sony">Sony</string>
+
+    <!-- Accessibility -->
+    <string name="brand_lg_desc">Select LG brand</string>
+    <string name="brand_samsung_desc">Select Samsung brand</string>
+    <string name="brand_tcl_desc">Select TCL brand</string>
+    <string name="brand_aoc_desc">Select AOC brand</string>
+    <string name="brand_philips_desc">Select Philips brand</string>
+    <string name="brand_philco_desc">Select Philco brand</string>
+    <string name="brand_sony_desc">Select Sony brand</string>
+    <string name="cd_brand_button">Select %s</string>
+    <string name="cd_touchpad_area">Touchpad area — swipe to navigate</string>
+
+    <!-- IR buttons -->
+    <string name="btn_power">Power</string>
+    <string name="btn_vol_up">Vol +</string>
+    <string name="btn_vol_down">Vol -</string>
+    <string name="btn_mute">Mute</string>
+    <string name="btn_ch_up">Ch +</string>
+    <string name="btn_ch_down">Ch -</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_menu">Menu</string>
+    <string name="btn_input">Input\nHDMI · AV</string>
+    <string name="btn_up">Up</string>
+    <string name="btn_down">Down</string>
+    <string name="btn_left">Left</string>
+    <string name="btn_right">Right</string>
+
+    <!-- Errors / warnings -->
+    <string name="error_no_ir">This device has no IR blaster. The app cannot work as a remote control.</string>
+
+    <!-- NoIrActivity -->
+    <string name="no_ir_title">This device has no IR blaster</string>
+    <string name="no_ir_subtitle">Universal IR Remote needs an IR blaster. Your device does not have this hardware.</string>
+    <string name="no_ir_learn_more">Learn more</string>
+    <string name="no_ir_dialog_title">What is an IR blaster?</string>
+    <string name="no_ir_dialog_message">An IR blaster is an infrared transmitter that emits IR light to control devices like TVs. Devices without this component cannot send remote control commands.</string>
+    <string name="no_ir_dialog_ok">Got it</string>
+
+    <!-- Group labels -->
+    <string name="group_label_channels">CHANNELS</string>
+    <string name="group_label_navigation">NAVIGATION</string>
+    <string name="group_label_volume">VOLUME</string>
+    <string name="group_label_system">SYSTEM</string>
+    <!-- RemoteActivity -->
+    <string name="title_remote">Remote Control</string>
+    <string name="action_trocar_tv">Change TV</string>
+    <string name="action_change_tv">Change TV</string>
+    <string name="action_touchpad_mode">Touchpad Mode</string>
+    <string name="action_dpad_mode">Button Mode</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Settings</string>
+    <string name="label_language">Language</string>
+    <string name="label_touchpad_sensitivity">Touchpad sensitivity</string>
+
+    <!-- IrTestActivity -->
+    <string name="ir_test_title">Test the IR blaster</string>
+    <string name="ir_test_instruction">Let\'s find the right code for your TV</string>
+    <string name="ir_test_subtitle">Code %1$d of %2$d — point the phone at the TV</string>
+    <string name="ir_test_subtitle_single">Point the phone at the TV, less than 3 meters</string>
+    <string name="ir_test_btn_test">TEST NOW</string>
+    <string name="ir_test_btn_worked">It worked</string>
+    <string name="ir_test_btn_not_worked">Didn\'t work</string>
+    <string name="ir_test_btn_retry">Try again</string>
+    <string name="ir_test_ask_tv_off_title">Is the TV off?</string>
+    <string name="ir_test_ask_tv_off_msg">If it\'s off, we\'ll turn it on first to confirm the command reached it.</string>
+    <string name="ir_test_tv_off_yes">Yes, it\'s off</string>
+    <string name="ir_test_tv_off_no">No, it\'s already on</string>
+    <string name="ir_test_vol_instruction">Point the phone at the TV and tap the button</string>
+    <string name="ir_test_vol_btn">VOL +</string>
+    <string name="ir_test_vol_question">Did the volume go up?</string>
+    <string name="ir_test_vol_yes">Yes</string>
+    <string name="ir_test_vol_no">No</string>
+    <string name="ir_test_power_sent">Command sent — waiting for TV to turn on</string>
+    <string name="ir_test_troubleshoot_title">Troubleshooting tips</string>
+    <string name="ir_test_tip_1">• Check that the IR lens is unobstructed</string>
+    <string name="ir_test_tip_2">• Try within 1 meter of the TV</string>
+    <string name="ir_test_tip_3">• Make sure the TV is plugged in</string>
+    <string name="ir_test_toast_confirmed">IR confirmed!</string>
+
+    <!-- Confirmation -->
+    <string name="confirm_power">Did the TV turn on / off?</string>
+    <string name="confirm_vol_up">Did the volume go up?</string>
+    <string name="confirm_vol_down">Did the volume go down?</string>
+    <string name="confirm_mute">Was the sound muted?</string>
+    <string name="confirm_ch_up">Did the channel go forward?</string>
+    <string name="confirm_ch_down">Did the channel go back?</string>
+    <string name="confirm_no">Didn\'t work</string>
+</resources>

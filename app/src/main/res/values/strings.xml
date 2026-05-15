@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="app_name">Universal IR Remote</string>
 
     <!-- Brand selection -->
@@ -40,24 +40,15 @@
     <string name="btn_left">Esquerda</string>
     <string name="btn_right">Direita</string>
 
-    <!-- Streaming shortcuts -->
-    <string name="streaming_netflix">Netflix</string>
-    <string name="streaming_youtube">YouTube</string>
-    <string name="streaming_prime">Prime</string>
-    <string name="streaming_disney">Disney+</string>
-    <string name="streaming_globoplay">Globo</string>
-    <string name="streaming_max">Max</string>
-
     <!-- Errors / warnings -->
     <string name="error_no_ir">Este dispositivo não possui IR blaster. O app não funcionará como controle remoto.</string>
-    <string name="streaming_open_manually">Abra o app manualmente no menu da TV</string>
 
     <!-- NoIrActivity -->
     <string name="no_ir_title">Este dispositivo não tem IR blaster</string>
     <string name="no_ir_subtitle">Universal IR Remote precisa de um IR blaster para funcionar. O seu aparelho não possui esse hardware.</string>
     <string name="no_ir_learn_more">Saiba mais</string>
     <string name="no_ir_dialog_title">O que é um IR blaster?</string>
-    <string name="no_ir_dialog_message">IR blaster é um transmissor infravermelho que emite luz IR para controlar aparelhos como TVs. Aparelhos sem esse componente não conseguem enviar comandos de controle remoto.</string>
+    <string name="no_ir_dialog_message" tools:ignore="Typos">IR blaster é um transmissor infravermelho que emite luz IR para controlar aparelhos como TVs. Aparelhos sem esse componente não conseguem enviar comandos de controle remoto.</string>
     <string name="no_ir_dialog_ok">Entendi</string>
 
     <!-- Labels de grupo — controle remoto -->
@@ -65,8 +56,6 @@
     <string name="group_label_navigation">NAVEGAÇÃO</string>
     <string name="group_label_volume">VOLUME</string>
     <string name="group_label_system">SISTEMA</string>
-    <string name="group_label_streaming">STREAMING</string>
-
     <!-- Subtitulo da tela de selecao de marca -->
     <string name="subtitle_select_brand">Selecione a marca da sua TV para começar</string>
 
@@ -85,7 +74,7 @@
 
     <!-- Novo fluxo de teste -->
     <string name="ir_test_ask_tv_off_title">A TV está desligada?</string>
-    <string name="ir_test_ask_tv_off_msg">Se estiver desligada, vamos ligar ela primeiro para confirmar que o comando chegou.</string>
+    <string name="ir_test_ask_tv_off_msg" tools:ignore="Typos">Se estiver desligada, vamos ligar ela primeiro para confirmar que o comando chegou.</string>
     <string name="ir_test_tv_off_yes">Sim, está desligada</string>
     <string name="ir_test_tv_off_no">Não, já está ligada</string>
     <string name="ir_test_vol_instruction">Aponte o celular para a TV e toque o botão</string>
@@ -93,12 +82,29 @@
     <string name="ir_test_vol_question">O volume aumentou?</string>
     <string name="ir_test_vol_yes">Sim</string>
     <string name="ir_test_vol_no">Não</string>
-    <string name="ir_test_power_sent">Comando enviado — aguarde a TV ligar</string>
+    <string name="ir_test_power_sent" tools:ignore="Typos">Comando enviado — aguarde a TV ligar</string>
     <string name="ir_test_troubleshoot_title">Dicas de solução</string>
     <string name="ir_test_tip_1">• Verifique se a lente IR está desobstruída</string>
     <string name="ir_test_tip_2">• Tente a menos de 1 metro da TV</string>
     <string name="ir_test_tip_3">• Certifique-se de que a TV está ligada na tomada</string>
     <string name="ir_test_toast_confirmed">IR confirmado!</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Configurações</string>
+    <string name="label_language">Idioma</string>
+    <string name="label_touchpad_sensitivity">Sensibilidade do touchpad</string>
+
+    <!-- Remote toggle -->
+    <string name="action_change_tv">Trocar TV</string>
+    <string name="action_touchpad_mode">Modo Touchpad</string>
+    <string name="action_dpad_mode">Modo Botões</string>
+
+    <!-- Remote -->
+    <string name="title_remote">Controle Remoto</string>
+
+    <!-- Accessibility -->
+    <string name="cd_brand_button">Selecionar %s</string>
+    <string name="cd_touchpad_area">Área de touchpad — deslize para navegar</string>
 
     <!-- Confirmação de funcionamento após comando IR -->
     <string name="confirm_power">A TV ligou / desligou?</string>

@@ -1,0 +1,18 @@
+Universal IR Remote lets you control your TV directly from your phone using the built-in infrared blaster — no Wi-Fi, no Bluetooth, no internet required.
+
+SUPPORTED BRANDS
+Sony, Samsung, LG, TCL, Philco, Philips, AOC, and more being added regularly.
+
+TWO CONTROL MODES
+• D-Pad — classic remote layout with all standard buttons (power, volume, channels, navigation, streaming shortcuts)
+• Touchpad — swipe to navigate, tap to select, pinch-and-hold for continuous scroll
+
+PRIVATE BY DESIGN
+No accounts. No analytics. No ads. No data leaves your device.
+
+FREE AND OPEN SOURCE
+Licensed under GPL-3.0. Source code available on GitHub. Distributed via F-Droid.
+
+REQUIREMENTS
+• Android 5.0 (Lollipop) or higher
+• Device with infrared blaster (common on Xiaomi, Poco, Redmi, and other mid-range phones)

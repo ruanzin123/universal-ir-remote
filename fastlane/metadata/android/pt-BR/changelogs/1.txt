@@ -1,0 +1,6 @@
+Lançamento inicial.
+
+• Modos de controle D-Pad e Touchpad
+• Suporte a Sony, Samsung, LG, TCL, Philco, Philips, AOC
+• Bilíngue: Português (Brasil) e Inglês
+• Funciona completamente offline — sem internet
