@@ -14,7 +14,6 @@
     <dimen name="btn_size_power">88dp</dimen>
     <dimen name="btn_size_action">68dp</dimen>
     <dimen name="btn_size_nav">60dp</dimen>
-    <dimen name="btn_streaming">52dp</dimen>
     <dimen name="btn_height_pill">56dp</dimen>
 
     <!-- D-pad -->
@@ -32,7 +31,6 @@
     <!-- Bordas -->
     <dimen name="border_width">1dp</dimen>
     <dimen name="header_height">60dp</dimen>
-    <dimen name="streaming_bar_height">72dp</dimen>
     <dimen name="icon_size_md">24dp</dimen>
     <dimen name="icon_size_sm">20dp</dimen>
     <dimen name="icon_size_lg">32dp</dimen>
@@ -45,7 +43,6 @@
     <dimen name="btn_radius_lg">20dp</dimen>
     <dimen name="btn_size_large">68dp</dimen>
     <dimen name="btn_size_normal">56dp</dimen>
-    <dimen name="btn_size_streaming">52dp</dimen>
     <dimen name="dpad_size">220dp</dimen>
     <dimen name="ok_size">84dp</dimen>
     <dimen name="corner_radius">16dp</dimen>
@@ -61,7 +58,6 @@
     <!-- Legacy dimens usadas em activity_ir_test e activity_main -->
     <dimen name="ir_button_size_normal">56dp</dimen>
     <dimen name="ir_button_size_large">72dp</dimen>
-    <dimen name="ir_button_size_streaming">52dp</dimen>
     <dimen name="ir_button_corner_radius">16dp</dimen>
     <dimen name="ir_button_min_spacing">8dp</dimen>
     <dimen name="touch_target_min">48dp</dimen>
@@ -74,6 +70,5 @@
     <dimen name="text_headline">24sp</dimen>
     <dimen name="text_display">48sp</dimen>
     <dimen name="text_dpad_arrow">20sp</dimen>
-    <dimen name="streaming_bar_item_size">52dp</dimen>
     <dimen name="divider_height">1dp</dimen>
 </resources>

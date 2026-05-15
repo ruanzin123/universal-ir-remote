@@ -6,8 +6,6 @@ import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
 import androidx.fragment.app.activityViewModels
-import com.google.android.material.chip.Chip
-import com.google.android.material.snackbar.Snackbar
 import io.github.ruamdev.irremote.R
 import io.github.ruamdev.irremote.core.model.CommandKey
 
@@ -41,17 +39,6 @@ class DpadFragment : Fragment() {
         )
         buttonMap.forEach { (id, key) ->
             view.findViewById<View>(id)?.setOnClickListener { viewModel.sendCommand(key) }
-        }
-
-        // Streaming — IR não controla apps, orienta usuário
-        val streamingClick = { chip: Chip ->
-            Snackbar.make(chip, R.string.streaming_open_manually, Snackbar.LENGTH_SHORT).show()
-        }
-        listOf(
-            R.id.btnNetflix, R.id.btnYoutube, R.id.btnPrime,
-            R.id.btnDisney, R.id.btnGlobo, R.id.btnMax
-        ).forEach { id ->
-            view.findViewById<Chip>(id)?.setOnClickListener { streamingClick(it as Chip) }
         }
     }
 }

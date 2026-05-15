@@ -43,17 +43,8 @@
     <string name="btn_left">Left</string>
     <string name="btn_right">Right</string>
 
-    <!-- Streaming shortcuts -->
-    <string name="streaming_netflix">Netflix</string>
-    <string name="streaming_youtube">YouTube</string>
-    <string name="streaming_prime">Prime</string>
-    <string name="streaming_disney">Disney+</string>
-    <string name="streaming_globoplay">Globo</string>
-    <string name="streaming_max">Max</string>
-
     <!-- Errors / warnings -->
     <string name="error_no_ir">This device has no IR blaster. The app cannot work as a remote control.</string>
-    <string name="streaming_open_manually">Open the app manually in the TV\'s menu</string>
 
     <!-- NoIrActivity -->
     <string name="no_ir_title">This device has no IR blaster</string>
@@ -68,8 +59,6 @@
     <string name="group_label_navigation">NAVIGATION</string>
     <string name="group_label_volume">VOLUME</string>
     <string name="group_label_system">SYSTEM</string>
-    <string name="group_label_streaming">STREAMING</string>
-
     <!-- RemoteActivity -->
     <string name="title_remote">Remote Control</string>
     <string name="action_trocar_tv">Change TV</string>

@@ -40,17 +40,8 @@
     <string name="btn_left">Esquerda</string>
     <string name="btn_right">Direita</string>
 
-    <!-- Streaming shortcuts -->
-    <string name="streaming_netflix">Netflix</string>
-    <string name="streaming_youtube">YouTube</string>
-    <string name="streaming_prime">Prime</string>
-    <string name="streaming_disney">Disney+</string>
-    <string name="streaming_globoplay">Globo</string>
-    <string name="streaming_max">Max</string>
-
     <!-- Errors / warnings -->
     <string name="error_no_ir">Este dispositivo não possui IR blaster. O app não funcionará como controle remoto.</string>
-    <string name="streaming_open_manually">Abra o app manualmente no menu da TV</string>
 
     <!-- NoIrActivity -->
     <string name="no_ir_title">Este dispositivo não tem IR blaster</string>
@@ -65,8 +56,6 @@
     <string name="group_label_navigation">NAVEGAÇÃO</string>
     <string name="group_label_volume">VOLUME</string>
     <string name="group_label_system">SISTEMA</string>
-    <string name="group_label_streaming">STREAMING</string>
-
     <!-- Subtitulo da tela de selecao de marca -->
     <string name="subtitle_select_brand">Selecione a marca da sua TV para começar</string>
 
