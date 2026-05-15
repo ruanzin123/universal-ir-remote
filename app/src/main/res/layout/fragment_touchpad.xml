@@ -5,7 +5,7 @@
     android:orientation="vertical">
 
     <!-- Área de gesto — ocupa todo espaço disponível -->
-    <dev.ruam.irremote.feature.touchpad.view.TouchpadView
+    <io.github.ruamdev.irremote.feature.touchpad.view.TouchpadView
         android:id="@+id/touchpad_view"
         android:layout_width="match_parent"
         android:layout_height="0dp"
