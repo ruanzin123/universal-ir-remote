@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="32dp">
+
+        <!-- Barra de streaming -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="68dp"
+            android:background="@color/bg_streaming_bar"
+            android:scrollbars="none"
+            android:fillViewport="false">
+
+            <com.google.android.material.chip.ChipGroup
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:gravity="center_vertical"
+                app:singleLine="true"
+                app:chipSpacingHorizontal="8dp">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/btnNetflix"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Netflix"
+                    android:textColor="@color/brand_netflix"
+                    android:textSize="11sp"
+                    android:fontFamily="sans-serif-medium"
+                    app:chipBackgroundColor="@color/bg_button"
+                    app:chipStrokeColor="@color/brand_netflix"
+                    app:chipStrokeWidth="1dp"
+                    app:rippleColor="@android:color/transparent"
+                    app:ensureMinTouchTargetSize="false"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/btnYoutube"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="YouTube"
+                    android:textColor="@color/brand_youtube"
+                    android:textSize="11sp"
+                    android:fontFamily="sans-serif-medium"
+                    app:chipBackgroundColor="@color/bg_button"
+                    app:chipStrokeColor="@color/brand_youtube"
+                    app:chipStrokeWidth="1dp"
+                    app:rippleColor="@android:color/transparent"
+                    app:ensureMinTouchTargetSize="false"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/btnPrime"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Prime"
+                    android:textColor="@color/brand_prime"
+                    android:textSize="11sp"
+                    android:fontFamily="sans-serif-medium"
+                    app:chipBackgroundColor="@color/bg_button"
+                    app:chipStrokeColor="@color/brand_prime"
+                    app:chipStrokeWidth="1dp"
+                    app:rippleColor="@android:color/transparent"
+                    app:ensureMinTouchTargetSize="false"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/btnDisney"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Disney+"
+                    android:textColor="@color/brand_disney"
+                    android:textSize="11sp"
+                    android:fontFamily="sans-serif-medium"
+                    app:chipBackgroundColor="@color/bg_button"
+                    app:chipStrokeColor="@color/brand_disney"
+                    app:chipStrokeWidth="1dp"
+                    app:rippleColor="@android:color/transparent"
+                    app:ensureMinTouchTargetSize="false"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/btnGlobo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Globo"
+                    android:textColor="@color/brand_globoplay"
+                    android:textSize="11sp"
+                    android:fontFamily="sans-serif-medium"
+                    app:chipBackgroundColor="@color/bg_button"
+                    app:chipStrokeColor="@color/brand_globoplay"
+                    app:chipStrokeWidth="1dp"
+                    app:rippleColor="@android:color/transparent"
+                    app:ensureMinTouchTargetSize="false"/>
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/btnMax"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="Max"
+                    android:textColor="@color/brand_max"
+                    android:textSize="11sp"
+                    android:fontFamily="sans-serif-medium"
+                    app:chipBackgroundColor="@color/bg_button"
+                    app:chipStrokeColor="@color/brand_max"
+                    app:chipStrokeWidth="1dp"
+                    app:rippleColor="@android:color/transparent"
+                    app:ensureMinTouchTargetSize="false"/>
+
+            </com.google.android.material.chip.ChipGroup>
+
+        </HorizontalScrollView>
+
+        <!-- Power -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:paddingTop="24dp"
+            android:paddingBottom="8dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_power"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:background="@drawable/btn_item_circle_state"
+                android:text=""
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                app:backgroundTint="@null"
+                app:icon="@drawable/ic_power"
+                app:iconTint="@color/accent_power"
+                app:iconSize="28dp"
+                app:iconGravity="textStart"
+                app:iconPadding="0dp"
+                app:rippleColor="@android:color/transparent"
+                app:cornerRadius="40dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Power"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp"
+                android:fontFamily="sans-serif-medium"/>
+
+        </LinearLayout>
+
+        <!-- Card Vol + Canal -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/btn_card_bg"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="16dp"
+            android:padding="12dp">
+
+            <!-- Vol Up / Down -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_vol_up"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/btn_item_state"
+                    android:text="Vol +"
+                    android:textColor="@color/text_label"
+                    android:textSize="12sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_vol_down"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/btn_item_state"
+                    android:text="Vol -"
+                    android:textColor="@color/text_label"
+                    android:textSize="12sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"/>
+
+            </LinearLayout>
+
+            <!-- Mute -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_mute"
+                android:layout_width="0dp"
+                android:layout_height="120dp"
+                android:layout_weight="0.8"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/btn_item_state"
+                android:text="Mudo"
+                android:textColor="@color/text_label"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif-medium"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                app:backgroundTint="@null"
+                app:rippleColor="@android:color/transparent"/>
+
+            <!-- Ch Up / Down -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_ch_up"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:background="@drawable/btn_item_state"
+                    android:text="CH +"
+                    android:textColor="@color/text_label"
+                    android:textSize="12sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_ch_down"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/btn_item_state"
+                    android:text="CH -"
+                    android:textColor="@color/text_label"
+                    android:textSize="12sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- D-pad -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:paddingTop="20dp"
+            android:paddingBottom="4dp">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="220dp"
+                android:layout_height="220dp"
+                android:background="@drawable/dpad_segment_bg">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_up"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:text="▲"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp"
+                    android:contentDescription="@string/btn_up"
+                    android:background="@android:color/transparent"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintBottom_toTopOf="@id/btn_ok"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_left"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:text="◀"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp"
+                    android:contentDescription="@string/btn_left"
+                    android:background="@android:color/transparent"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/btn_ok"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_ok"
+                    android:layout_width="76dp"
+                    android:layout_height="76dp"
+                    android:background="@drawable/dpad_ok_state"
+                    android:text="OK"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp"
+                    android:fontFamily="sans-serif-medium"
+                    android:textStyle="bold"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:cornerRadius="38dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_right"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:text="▶"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp"
+                    android:contentDescription="@string/btn_right"
+                    android:background="@android:color/transparent"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/btn_ok"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_down"
+                    android:layout_width="72dp"
+                    android:layout_height="72dp"
+                    android:text="▼"
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp"
+                    android:contentDescription="@string/btn_down"
+                    android:background="@android:color/transparent"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:backgroundTint="@null"
+                    app:rippleColor="@android:color/transparent"
+                    app:layout_constraintTop_toBottomOf="@id/btn_ok"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </LinearLayout>
+
+        <!-- Card Home / Voltar / Entrada / Menu -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/btn_card_bg"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginTop="20dp"
+            android:padding="12dp">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_home"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:background="@drawable/btn_item_pill_state"
+                android:text="Home"
+                android:textColor="@color/text_label"
+                android:textSize="11sp"
+                android:fontFamily="sans-serif-medium"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                app:backgroundTint="@null"
+                app:rippleColor="@android:color/transparent"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_back"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/btn_item_pill_state"
+                android:text="Voltar"
+                android:textColor="@color/text_label"
+                android:textSize="11sp"
+                android:fontFamily="sans-serif-medium"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                app:backgroundTint="@null"
+                app:rippleColor="@android:color/transparent"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_input"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/btn_item_pill_state"
+                android:text="Fonte"
+                android:textColor="@color/text_label"
+                android:textSize="11sp"
+                android:fontFamily="sans-serif-medium"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                app:backgroundTint="@null"
+                app:rippleColor="@android:color/transparent"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_menu"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/btn_item_pill_state"
+                android:text="Menu"
+                android:textColor="@color/text_label"
+                android:textSize="11sp"
+                android:fontFamily="sans-serif-medium"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                app:backgroundTint="@null"
+                app:rippleColor="@android:color/transparent"/>
+
+        </LinearLayout>
+
+        <Space android:layout_width="match_parent" android:layout_height="24dp"/>
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

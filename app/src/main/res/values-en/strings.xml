@@ -24,6 +24,7 @@
     <string name="brand_philco_desc">Select Philco brand</string>
     <string name="brand_sony_desc">Select Sony brand</string>
     <string name="cd_brand_button">Select %s</string>
+    <string name="cd_touchpad_area">Touchpad area — swipe to navigate</string>
 
     <!-- IR buttons -->
     <string name="btn_power">Power</string>

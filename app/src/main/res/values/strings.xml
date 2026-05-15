@@ -115,6 +115,7 @@
 
     <!-- Accessibility -->
     <string name="cd_brand_button">Selecionar %s</string>
+    <string name="cd_touchpad_area">Área de touchpad — deslize para navegar</string>
 
     <!-- Confirmação de funcionamento após comando IR -->
     <string name="confirm_power">A TV ligou / desligou?</string>

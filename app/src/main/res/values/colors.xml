@@ -43,6 +43,9 @@
     <color name="bg_surface_pressed">#FF32324A</color>
     <color name="bg_divider">#FF2A2A3A</color>
 
+    <!-- Touchpad -->
+    <color name="touchpad_background">#1A1A2E</color>
+
     <!-- Legacy aliases -->
     <color name="accent_error">@color/status_error</color>
     <color name="accent_success">@color/status_success</color>
