@@ -5,18 +5,23 @@ plugins {
     alias(libs.plugins.kotlin.android)
 }
 
-// Lê credenciais de signing do local.properties (não versionado)
 val localProps = Properties().apply {
     val f = rootProject.file("local.properties")
     if (f.exists()) load(f.inputStream())
 }
 
+// Só cria signingConfig se todas as propriedades estiverem presentes
+val hasSigningConfig = listOf(
+    "signing.storeFile", "signing.storePassword",
+    "signing.keyAlias", "signing.keyPassword"
+).all { localProps.containsKey(it) }
+
 android {
-    namespace = "dev.ruam.irremote"
+    namespace = "io.github.ruamdev.irremote"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "dev.ruam.irremote"
+        applicationId = "io.github.ruamdev.irremote"
         minSdk = 21
         targetSdk = 35
         versionCode = 1
@@ -25,12 +30,14 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
-    signingConfigs {
-        create("release") {
-            storeFile = rootProject.file(localProps["signing.storeFile"] as String)
-            storePassword = localProps["signing.storePassword"] as String
-            keyAlias = localProps["signing.keyAlias"] as String
-            keyPassword = localProps["signing.keyPassword"] as String
+    if (hasSigningConfig) {
+        signingConfigs {
+            create("release") {
+                storeFile     = rootProject.file(localProps["signing.storeFile"] as String)
+                storePassword = localProps["signing.storePassword"] as String
+                keyAlias      = localProps["signing.keyAlias"] as String
+                keyPassword   = localProps["signing.keyPassword"] as String
+            }
         }
     }
 
@@ -46,7 +53,9 @@ android {
     buildTypes {
         release {
             isMinifyEnabled = true
-            signingConfig = signingConfigs.getByName("release")
+            if (hasSigningConfig) {
+                signingConfig = signingConfigs.getByName("release")
+            }
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
