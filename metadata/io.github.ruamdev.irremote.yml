@@ -1,0 +1,38 @@
+Categories:
+  - Multimedia
+
+License: GPL-3.0-only
+
+AuthorName: ruamdev
+AuthorEmail: ruamalexandre773@gmail.com
+SourceCode: https://github.com/ruamdev/universal-ir-remote
+IssueTracker: https://github.com/ruamdev/universal-ir-remote/issues
+
+Summary: Control your TV with your phone's IR blaster
+Description: |
+  Universal IR Remote lets you control your TV using your phone's built-in
+  infrared blaster. No internet, no accounts, no ads, no telemetry.
+
+  Features:
+  * D-Pad mode with all standard TV buttons
+  * Touchpad mode with gesture navigation
+  * Supports Sony, Samsung, LG, TCL, Philco, Philips, AOC
+  * Multi-set IR code fallback per brand
+  * Bilingual: Portuguese (Brazil) and English
+  * Works entirely offline
+
+RepoType: git
+Repo: https://github.com/ruamdev/universal-ir-remote
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - release
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1
